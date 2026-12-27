@@ -13,6 +13,9 @@ npm i @nx/nest
 ```bash
 npx nx g @nx/nest:app apps/gateway
 ```
+```bash
+npx nx g @nx/nest:app apps/payment
+```
 ---
 
 ####
