@@ -22,6 +22,9 @@ npm i opossum axios
 ```bash
 npm i --save-dev @types/opossum
 ```
+```bash
+code .
+```
 ---
 
 ####
