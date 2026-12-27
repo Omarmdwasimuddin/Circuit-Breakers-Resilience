@@ -201,3 +201,5 @@ npx nx serve gateway
 <img width="1307" height="390" alt="image" src="https://github.com/user-attachments/assets/056b87ba-3397-4181-943b-befdc3d03125" />
 
 <img width="1303" height="382" alt="image" src="https://github.com/user-attachments/assets/b2d47eef-9894-4801-a4eb-9c4d88061540" />
+
+<img width="1309" height="745" alt="image" src="https://github.com/user-attachments/assets/5f283075-f2e4-4780-9af7-106ea465130b" />
