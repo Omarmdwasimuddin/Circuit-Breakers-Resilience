@@ -19,6 +19,9 @@ npx nx g @nx/nest:app apps/payment
 ```bash
 npm i opossum axios
 ```
+```bash
+npm i --save-dev @types/opossum
+```
 ---
 
 ####
