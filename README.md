@@ -198,8 +198,5 @@ npx nx serve gateway
 ```
 ---
 
-####
-```ts
+<img width="1307" height="390" alt="image" src="https://github.com/user-attachments/assets/056b87ba-3397-4181-943b-befdc3d03125" />
 
-```
----
