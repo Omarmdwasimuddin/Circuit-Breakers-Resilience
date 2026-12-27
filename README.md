@@ -190,8 +190,11 @@ export class AppController {
 ---
 
 ####
-```ts
-
+```bash
+npx nx serve payment
+```
+```bash
+npx nx serve gateway
 ```
 ---
 
